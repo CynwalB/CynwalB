@@ -1,7 +1,7 @@
 <h1 align="center">Salut 👋, je suis Cynwal</h1>
 <h3 align="center">Étudiant en informatique à EPITECH Lille. Passionné par l’innovation, l’administration système et le DevOps, je suis également développeur web full-stack, avec un intérêt particulier pour l’automatisation et l’IA.</h3>
 
-- 📝 J'ai aussi développé mon propre portfolio en Next.JS : [https://cynwal-bureau.fr/](https://cynwal-bureau.fr/)
+- J'ai aussi développé mon propre portfolio : [https://cynwal-bureau.fr/](https://cynwal-bureau.fr/)
 
 <h3 align="left">Mes liens :</h3>
 <p align="left">
