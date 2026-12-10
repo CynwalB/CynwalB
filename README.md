@@ -1,5 +1,5 @@
 <h1 align="center">Salut 👋, je suis Cynwal</h1>
-<h3 align="center">Un étudiant en informatique à EPITECH Lille. Je suis un développeur Web Full Stack et Lua.J’ai notamment développé des serveurs de jeu sur FiveM ainsi que des sites associés.</h3>
+<h3 align="center">Étudiant en informatique à EPITECH Lille. Passionné par l’innovation, l’administration système et le DevOps, je suis également développeur web full-stack, avec un intérêt particulier pour l’automatisation et l’IA.</h3>
 
 - 📝 J'ai aussi développé mon propre portfolio en Next.JS : [https://cynwal-bureau.fr/](https://cynwal-bureau.fr/)
 
