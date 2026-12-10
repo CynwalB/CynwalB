@@ -4,7 +4,7 @@
 <h3 align="left">Mes liens :</h3>
 <p align="left">
 <a href="https://linkedin.com/in/https://www.linkedin.com/in/cynwal/" target="blank"><img align="center" src="https://raw.githubusercontent.com/rahuldkjain/github-profile-readme-generator/master/src/images/icons/Social/linked-in-alt.svg" alt="LinkedIn" height="30" width="40" /></a>
-<a href="https://cynwal-bureau.fr" target="blank"><img align="center" src="https://media.licdn.com/dms/image/v2/D4E35AQGGW2u5JfkStg/profile-framedphoto-shrink_800_800/B4EZdgxUM3HQAo-/0/1749675230448?e=1797516000&v=beta&t=RXkfih8F8MrJ_UvVageWKGEbEHTbjQEMZAXEfeWf08k" alt="Portfolio" height="30" width="40" /></a>
+<a href="https://cynwal-bureau.fr" target="blank"><img align="center" src="https://media.licdn.com/dms/image/v2/D4E35AQGGW2u5JfkStg/profile-framedphoto-shrink_800_800/B4EZdgxUM3HQAo-/0/1749675230448?e=1797516000&v=beta&t=RXkfih8F8MrJ_UvVageWKGEbEHTbjQEMZAXEfeWf08k" alt="Portfolio" height="40" width="40" /></a>
 </p>
 
 <h3 align="left">Les outils utilisés :</h3>
